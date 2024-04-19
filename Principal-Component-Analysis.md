@@ -8,7 +8,7 @@ $$X = P \Lambda^{1/2} Q^T,$$
 where 
 
 * $P$ are the normalized eigenvectors of matrix $XX^T$ (columns of $P$ are called the _left singular vectors of_ $X$). By normalised eigenvectors we mean: $P^T P = I$. 
-* $Q$ are the normalized eigenvectors of correlation matrix $X^TX$ (columns of $Q$ are called the _right singular vectors of_ $X$). 
+* $Q$ are the normalized eigenvectors of the correlation matrix $X^TX$ (columns of $Q$ are called the _right singular vectors of_ $X$). 
 * $\Lambda^{1/2} = \Delta$, where $\Lambda$ is the diagonal matrix of the eigenvalues of the correlation matrix $XX^T$. 
 
 Now, once we have found such SVD, we are done. In particular, in the language of PCA the scores $F$ are given by:
