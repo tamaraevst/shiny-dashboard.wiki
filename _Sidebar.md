@@ -5,3 +5,4 @@
   * [Contribution of an observation to a principal component](https://github.com/tamaraevst/shiny-dashboard/wiki/Principal-Component-Analysis#contribution-of-an-observation-to-a-principal-component)
   * [PCA on samples](https://github.com/tamaraevst/shiny-dashboard/wiki/Principal-Component-Analysis#pca-on-samples)
   * [PCA on genes](https://github.com/tamaraevst/shiny-dashboard/wiki/Principal-Component-Analysis#pca-on-genes)
+  * [Further reading on PCA](https://github.com/tamaraevst/shiny-dashboard/wiki/Principal-Component-Analysis#further-reading-on-pca)
