@@ -21,7 +21,7 @@ The scores give the length of the projections of the observations on the compone
 
 From the definition of $F$ (see Eq.(1)) and the fact that $P^T P = I$, we can it is trivial that $F^T F = \Lambda$. In words, the eigenvalue associated to a principal component is equal to the sum of the squared factor scores for this component. This means the importance of an observation for a principal component may be naturally obtained as the ratio of the squared factor score of the given observation and the eigenvalue associated with that component. This equates to the following form:
 
-$$C_{i, l} = \frac{f_{i, l}^2}{\lambda_l},$$ 
+$$C_{i, l} = \frac{f_{i, l}^2}{\lambda_l}, \quad (2)$$ 
 
 where
 
@@ -29,6 +29,8 @@ where
 * $l$ is the principal component, 
 * $f_{i, l}$ is the factor score of the observation at the chosen PC, 
 * $\lambda_l$ is the eigenvalue associated with the PC.
+
+If we want to calculate the individual contributions to more than one PC, we can simply use the same definition as above in Eq.(2), except use the ratio of the sum of factor scores for given principal components and the sum of their eigenvalues. 
 
 ## PCA on samples 
 Assuming $X$ is the expression matrix, as described in Section [Data](https://github.com/tamaraevst/shiny-dashboard/wiki/Data), when we perform the PCA on samples, this means that we are computing the PCs of the transpose of the original matrix, i.e. matrix $X^T$. We therefore find the principal components summarising the key variations in the gene expression across samples or groups of samples (which are specified in the meta-data). This means that by plotting the new variables on the principal component axes, we are able to see what samples cluster together with each other. The number of genes $N$ that are used to find the principal components is user-specifiable; for instance, $N=500$ would correspond to the top 500 genes, which are the first 500 genes with the largest cumulative expression across all given samples:
