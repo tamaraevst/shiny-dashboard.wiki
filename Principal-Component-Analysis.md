@@ -47,5 +47,5 @@ Contrary to the PCA on samples, when performing PCA on genes, we deal directly w
 
  ## Further reading on PCA
 1) Herve Abdi and Lynne J. Williams: [Principal component analysis](http://staff.ustc.edu.cn/~zwp/teach/MVA/abdi-awPCA2010.pdf)
-2) Jon Shlens:[A tutorial on principal component analysis: Derivation, Discussion and Singular Value Decomposition](https://www.cs.princeton.edu/picasso/mats/PCA-Tutorial-Intuition_jp.pdf)
+2) Jon Shlens: [A tutorial on principal component analysis: Derivation, Discussion and Singular Value Decomposition](https://www.cs.princeton.edu/picasso/mats/PCA-Tutorial-Intuition_jp.pdf)
 3) Markus Ringnér: [What is principal component analysis?](https://www.nature.com/articles/nbt0308-303) 
