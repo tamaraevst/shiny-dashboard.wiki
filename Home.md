@@ -4,3 +4,5 @@ You can navigate to the relevant sections using the links below:
 
 * [Data](https://github.com/tamaraevst/shiny-dashboard/wiki/Data)
 * [Principal Component Analysis](https://github.com/tamaraevst/shiny-dashboard/wiki/Principal-Component-Analysis)
+* [Enrichment Anlysis](https://github.com/tamaraevst/shiny-dashboard/wiki/Enrichment-Analysis)
+* [Differential Expression & Pathway Visualisation](https://github.com/tamaraevst/shiny-dashboard/wiki/Differential-Expression-&-Pathway-Visualisation)
