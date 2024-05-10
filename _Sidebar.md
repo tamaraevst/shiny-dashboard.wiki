@@ -1,5 +1,5 @@
 * [Home](https://github.com/tamaraevst/shiny-dashboard/wiki)
-* [Data](https://github.com/tamaraevst/shiny-dashboard/wiki/Data)
+* [Data](https://github.com/tamaraevst/shiny-dashboard/wiki/Preparing-your-data)
 * [Principal Component Analysis](https://github.com/tamaraevst/shiny-dashboard/wiki/Principal-Component-Analysis)
   * [Brief overview of Principal Component Analysis (PCA)](https://github.com/tamaraevst/shiny-dashboard/wiki/Principal-Component-Analysis#brief-overview-of-principal-component-analysis-pca)
   * [Contribution of an observation to a principal component](https://github.com/tamaraevst/shiny-dashboard/wiki/Principal-Component-Analysis#contribution-of-an-observation-to-a-principal-component)
