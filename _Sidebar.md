@@ -8,6 +8,6 @@
   * [Further reading on PCA](https://github.com/tamaraevst/shiny-dashboard/wiki/Principal-Component-Analysis#further-reading-on-pca)
 * [Enrichment Analysis](https://github.com/tamaraevst/shiny-dashboard/wiki/Enrichment-Analysis)
   * [Overview of implementation](https://github.com/tamaraevst/shiny-dashboard/wiki/Enrichment-Analysis#overview-of-implementation)
-  * [Further information about GSEA](https://github.com/tamaraevst/shiny-dashboard/wiki/Enrichment-Analysis#further-information-about-gsea)
-  * [Further information about fGSEA](https://github.com/tamaraevst/shiny-dashboard/wiki/Enrichment-Analysis#further-information-about-fgsea)
+  * [Further information about GSEA algorithm](https://github.com/tamaraevst/shiny-dashboard/wiki/Enrichment-Analysis#further-information-about-gsea-algorithm)
+  * [Further information about fGSEA algorithm](https://github.com/tamaraevst/shiny-dashboard/wiki/Enrichment-Analysis#further-information-about-fgsea-algorithm)
 
