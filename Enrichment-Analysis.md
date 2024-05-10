@@ -4,6 +4,6 @@ Having performed Principal Component Analysis on the samples, we now rank the ge
 ## Further information about GSEA 
 1) Aravind Subramanian, Pablo Tamayo, Vamsi K. Mootha, Sayan Mukherjee, Benjamin L. Ebert, Michael A. Gillette, Amanda Paulovich, Scott L. Pomeroy, Todd R. Golub, Eric S. Lander, Jill P. Mesirov: [Gene set enrichment analysis: A knowledge-based approach for interpreting genome-wide expression profiles](https://www.pnas.org/doi/10.1073/pnas.0506580102#body-ref-ref7)
 
-## Further information on fGSEA algorithm
+## Further information on fGSEA 
 1) Gennady Korotkevich, Vladimir Sukhov, Nikolay Budin, Boris Shpak, Maxim N. Artyomov, Alexey Sergushichev: [Fast gene set enrichment analysis](https://www.biorxiv.org/content/10.1101/060012v3)
 2) Repository of fGSEA: [https://github.com/ctlab/fgsea](https://github.com/ctlab/fgsea)
