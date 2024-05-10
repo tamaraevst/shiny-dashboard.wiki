@@ -10,4 +10,6 @@
   * [Overview of implementation](https://github.com/tamaraevst/shiny-dashboard/wiki/Enrichment-Analysis#overview-of-implementation)
   * [Further information about GSEA algorithm](https://github.com/tamaraevst/shiny-dashboard/wiki/Enrichment-Analysis#further-information-about-gsea-algorithm)
   * [Further information about fGSEA algorithm](https://github.com/tamaraevst/shiny-dashboard/wiki/Enrichment-Analysis#further-information-about-fgsea-algorithm)
-
+* [Differential Expression & Pathview Analysis](https://github.com/tamaraevst/shiny-dashboard/wiki/Differential-Expression-&-Pathview-Analysis)
+  * [Differential Expression Analysis](https://github.com/tamaraevst/shiny-dashboard/wiki/Differential-Expression-&-Pathview-Analysis#differential-expression-analysis)
+  * [Pathway Visualisation](https://github.com/tamaraevst/shiny-dashboard/wiki/Differential-Expression-&-Pathview-Analysis#pathway-visualisation) 
