@@ -43,7 +43,7 @@ where
 * $n$ is the number of samples.
 
  ## PCA on genes
-Contrary to the PCA on samples, when performing PCA on genes, we deal directly with the original expression matrix $X$ (rather than its transpose). Therefore, we measure the variance across individual gene expression and transform the sample onto a new coordinate system. This approach is not commonly used in gene analyses, as it assumes that genes become observations (rather than samples). However, this PCA may uncover genes with large expression levels and we include it in the app for completeness. 
+Contrary to the PCA on samples, when performing PCA on genes, we deal directly with the original expression matrix $X$ (rather than its transpose). Therefore, we measure the variance across individual gene expression and transform the samples onto a new coordinate system. This approach is not commonly used in gene analyses, as it assumes that genes become observations (rather than samples). However, this PCA may uncover genes with large expression levels and we include it in the app for completeness. 
 
  ## Further reading on PCA
 1) Herve Abdi and Lynne J. Williams: [Principal component analysis](http://staff.ustc.edu.cn/~zwp/teach/MVA/abdi-awPCA2010.pdf)
