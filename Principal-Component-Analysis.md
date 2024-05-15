@@ -19,7 +19,7 @@ The scores give the length of the projections of the observations on the compone
 
 ## Contribution of an observation to a principal component
 
-From the definition of $F$ (see Eq.(1)) and the fact that $P^T P = I$, we can it is trivial that $F^T F = \Lambda$. In words, the eigenvalue associated to a principal component is equal to the sum of the squared factor scores for this component. This means the importance of an observation for a principal component may be naturally obtained as the ratio of the squared factor score of the given observation and the eigenvalue associated with that component. This equates to the following form:
+From the definition of $F$ (see Eq.(1)) and the fact that $P^T P = I$, we it is trivial to prove that $F^T F = \Lambda$. In words, the eigenvalue associated to a principal component is equal to the sum of the squared factor scores for this component. This means the importance of an observation for a principal component may be naturally obtained as the ratio of the squared factor score of the given observation and the eigenvalue associated with that component. This equates to the following form:
 
 $$C_{i, l} = \frac{f_{i, l}^2}{\lambda_l}, \quad (2)$$ 
 
